@@ -1,0 +1,2 @@
+* [`platform/deta`](https://github.com/outloudvi/toromaji-tg-bot/tree/platform/deta) (**current**): [Deta](https://deta.sh/) with [Telegraf](https://telegraf.js.org)
+* [`platform/vercel`](https://github.com/outloudvi/toromaji-tg-bot/tree/platform/vercel): [Vercel](https://vercel.com/) with [node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api).
